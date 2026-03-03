@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #ffffff 0%, #fff5eb 100%);
+  background-attachment: fixed;
+
+  background: 
+    url('/bck.png'), 
+    linear-gradient(135deg, #ffffff 0%, #fff5eb 100%);
+    
+  background-attachment: fixed;
+  background-size: 200px; /* Adjust this to make your PNG larger or smaller */
+  background-repeat: repeat; /* This tiles the image */
+  z-index: -1;
+}

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* Gradient: Fading from bottom (orange) to top (white) */
+  /* to top means the color listed last is at the top */
+  background: linear-gradient(to top, #fff5eb 0%, #ffffff 100%);
+  
+  /* To ensure the gradient covers the full screen even if content is short */
+  min-height: 100vh;
+  background-attachment: fixed;
+}
+
+/* If you want a more noticeable "Orange Light" at the very bottom */
+.login-wrapper {
+  background: linear-gradient(to top, rgba(255, 146, 44, 0.15) 0%, rgba(255, 255, 255, 0) 50%);
+  min-height: 100vh;
+}

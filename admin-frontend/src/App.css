@@ -1,0 +1,167 @@
+/* Container to center the login card on the full page */
+.login-wrapper {
+    min-height: 100vh;
+    background-color: #f8f9fa; /* Light grey scale background */
+}
+
+/* The Login Card */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+}
+
+/* Custom Input Styling */
+.custom-input:focus {
+    border-color: #FF922C;
+    box-shadow: 0 0 0 0.25rem rgba(255, 146, 44, 0.25);
+}
+
+/* The Primary Orange Button */
+.btn-login {  
+    background-color: #FF922C !important;
+    border: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #e67e22 !important; /* Slightly darker orange */
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(255, 146, 44, 0.3);
+}
+
+.btn-login:disabled {
+    background-color: #ffb875 !important;
+    cursor: not-allowed;
+}
+
+/* Secondary Typography */
+.text-secondary {
+    color: #6c757d !important;
+}
+
+/* Sidebar Container */
+.custom-sidebar {
+    width: 220px; /* Reduced width */
+    height: 100vh;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-right: 1px solid #dee2e6;
+    position: sticky;
+    top: 0;
+    transition: all 0.3s ease;
+}
+
+.sidebar-brand span {
+    color: #495057; /* Dark Grey */
+}
+
+/* Base Link Styling (Greyscale) */
+.sidebar-link {
+    color: #6c757d !important; /* Medium Grey */
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 10px 16px !important;
+    border-radius: 50px !important; /* Perfect Pill Shape */
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover State */
+.sidebar-link:hover {
+    background-color: #f8f9fa !important;
+    color: #FF922C !important;
+}
+
+/* Active State (Your Specific Orange #FF922C) */
+.sidebar-link.active {
+    background-color: #FF922C !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(255, 146, 44, 0.3);
+}
+
+/* Icon Sizing */
+.sidebar-link i {
+    font-size: 1.1rem;
+}
+
+/* Logout Button Styling */
+.logout-btn {
+    background: transparent;
+    border: none;
+    color: #adb5bd; /* Light Grey */
+    padding: 10px 16px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #fff1f0;
+    color: #dc3545; /* Bootstrap Red for Logout */
+}
+
+/* Indicator Light Effect */
+.status-light {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+/* Horizontal Card Styling */
+.inventory-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-left: 4px solid transparent !important;
+}
+
+.inventory-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08) !important;
+}
+
+/* Thumbnail image */
+.food-img-mini {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border: 1px solid #eee;
+}
+
+/* Toggle Switch Styling */
+.custom-switch .form-check-input:checked {
+    background-color: #FF922C; /* Your Orange */
+    border-color: #FF922C;
+}
+
+.custom-switch .form-check-input {
+    cursor: pointer;
+    width: 2.5em;
+    height: 1.25em;
+}
+
+.small-badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    color: #6c757d;
+}
+
+.delete-icon-btn {
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.delete-icon-btn:hover {
+    transform: scale(1.2);
+}
+
+/* Optional: Make the trash icon slightly transparent until hover */
+.delete-icon-btn i {
+    opacity: 0.7;
+}
+
+.delete-icon-btn:hover i {
+    opacity: 1;
+}
